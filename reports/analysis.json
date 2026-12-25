@@ -1,0 +1,704 @@
+{
+  "calibration_dev": [
+    {
+      "guardrail_power": 0.8,
+      "n_per_arm": 5800,
+      "ship_upper_max": 0.0,
+      "worlds": {
+        "effective": {
+          "correct_rate": 0.74,
+          "expected": "SHIP",
+          "iterate": 0.26,
+          "reasons": {
+            "EFFECT_CONFIRMED": 0.74,
+            "GUARDRAIL_NOT_RULED_OUT": 0.255,
+            "INVALID_SRM": 0.005
+          },
+          "runs": 200,
+          "ship": 0.74,
+          "stop": 0.0,
+          "true_csat_diff": 0.0,
+          "true_rel": -0.1105,
+          "true_reopen_diff": 0.0
+        },
+        "harmful": {
+          "correct_rate": 1.0,
+          "expected": "NOT_SHIP",
+          "iterate": 0.085,
+          "reasons": {
+            "GUARDRAIL_HARM": 0.915,
+            "GUARDRAIL_NOT_RULED_OUT": 0.085
+          },
+          "runs": 200,
+          "ship": 0.0,
+          "stop": 0.915,
+          "true_csat_diff": 0.0194,
+          "true_rel": -0.1105,
+          "true_reopen_diff": 0.0324
+        },
+        "mde": {
+          "correct_rate": 0.755,
+          "expected": "SHIP",
+          "iterate": 0.245,
+          "reasons": {
+            "EFFECT_CONFIRMED": 0.755,
+            "GUARDRAIL_NOT_RULED_OUT": 0.23,
+            "INCONCLUSIVE": 0.015
+          },
+          "runs": 200,
+          "ship": 0.755,
+          "stop": 0.0,
+          "true_csat_diff": 0.0,
+          "true_rel": -0.08,
+          "true_reopen_diff": 0.0
+        },
+        "null": {
+          "correct_rate": 1.0,
+          "expected": "NOT_SHIP",
+          "iterate": 0.11,
+          "reasons": {
+            "FUTILE": 0.89,
+            "INCONCLUSIVE": 0.11
+          },
+          "runs": 200,
+          "ship": 0.0,
+          "stop": 0.89,
+          "true_csat_diff": 0.0,
+          "true_rel": 0.0,
+          "true_reopen_diff": 0.0
+        },
+        "small": {
+          "correct_rate": 0.94,
+          "expected": "NOT_SHIP",
+          "iterate": 0.665,
+          "reasons": {
+            "EFFECT_CONFIRMED": 0.06,
+            "FUTILE": 0.275,
+            "GUARDRAIL_NOT_RULED_OUT": 0.025,
+            "INCONCLUSIVE": 0.64
+          },
+          "runs": 200,
+          "ship": 0.06,
+          "stop": 0.275,
+          "true_csat_diff": 0.0,
+          "true_rel": -0.03,
+          "true_reopen_diff": 0.0
+        }
+      }
+    },
+    {
+      "guardrail_power": 0.8,
+      "n_per_arm": 5800,
+      "ship_upper_max": -0.02,
+      "worlds": {
+        "effective": {
+          "correct_rate": 0.74,
+          "expected": "SHIP",
+          "iterate": 0.26,
+          "reasons": {
+            "EFFECT_CONFIRMED": 0.74,
+            "GUARDRAIL_NOT_RULED_OUT": 0.255,
+            "INVALID_SRM": 0.005
+          },
+          "runs": 200,
+          "ship": 0.74,
+          "stop": 0.0,
+          "true_csat_diff": 0.0,
+          "true_rel": -0.1105,
+          "true_reopen_diff": 0.0
+        },
+        "harmful": {
+          "correct_rate": 1.0,
+          "expected": "NOT_SHIP",
+          "iterate": 0.085,
+          "reasons": {
+            "GUARDRAIL_HARM": 0.915,
+            "GUARDRAIL_NOT_RULED_OUT": 0.085
+          },
+          "runs": 200,
+          "ship": 0.0,
+          "stop": 0.915,
+          "true_csat_diff": 0.0194,
+          "true_rel": -0.1105,
+          "true_reopen_diff": 0.0324
+        },
+        "mde": {
+          "correct_rate": 0.755,
+          "expected": "SHIP",
+          "iterate": 0.245,
+          "reasons": {
+            "EFFECT_CONFIRMED": 0.755,
+            "GUARDRAIL_NOT_RULED_OUT": 0.23,
+            "INCONCLUSIVE": 0.015
+          },
+          "runs": 200,
+          "ship": 0.755,
+          "stop": 0.0,
+          "true_csat_diff": 0.0,
+          "true_rel": -0.08,
+          "true_reopen_diff": 0.0
+        },
+        "null": {
+          "correct_rate": 1.0,
+          "expected": "NOT_SHIP",
+          "iterate": 0.11,
+          "reasons": {
+            "FUTILE": 0.89,
+            "INCONCLUSIVE": 0.11
+          },
+          "runs": 200,
+          "ship": 0.0,
+          "stop": 0.89,
+          "true_csat_diff": 0.0,
+          "true_rel": 0.0,
+          "true_reopen_diff": 0.0
+        },
+        "small": {
+          "correct_rate": 0.955,
+          "expected": "NOT_SHIP",
+          "iterate": 0.68,
+          "reasons": {
+            "EFFECT_CONFIRMED": 0.045,
+            "FUTILE": 0.275,
+            "GUARDRAIL_NOT_RULED_OUT": 0.02,
+            "INCONCLUSIVE": 0.66
+          },
+          "runs": 200,
+          "ship": 0.045,
+          "stop": 0.275,
+          "true_csat_diff": 0.0,
+          "true_rel": -0.03,
+          "true_reopen_diff": 0.0
+        }
+      }
+    },
+    {
+      "guardrail_power": 0.9,
+      "n_per_arm": 7700,
+      "ship_upper_max": 0.0,
+      "worlds": {
+        "effective": {
+          "correct_rate": 0.905,
+          "expected": "SHIP",
+          "iterate": 0.095,
+          "reasons": {
+            "EFFECT_CONFIRMED": 0.905,
+            "GUARDRAIL_NOT_RULED_OUT": 0.095
+          },
+          "runs": 200,
+          "ship": 0.905,
+          "stop": 0.0,
+          "true_csat_diff": 0.0,
+          "true_rel": -0.1105,
+          "true_reopen_diff": 0.0
+        },
+        "harmful": {
+          "correct_rate": 1.0,
+          "expected": "NOT_SHIP",
+          "iterate": 0.04,
+          "reasons": {
+            "GUARDRAIL_HARM": 0.96,
+            "GUARDRAIL_NOT_RULED_OUT": 0.04
+          },
+          "runs": 200,
+          "ship": 0.0,
+          "stop": 0.96,
+          "true_csat_diff": 0.0194,
+          "true_rel": -0.1105,
+          "true_reopen_diff": 0.0324
+        },
+        "mde": {
+          "correct_rate": 0.885,
+          "expected": "SHIP",
+          "iterate": 0.115,
+          "reasons": {
+            "EFFECT_CONFIRMED": 0.885,
+            "GUARDRAIL_NOT_RULED_OUT": 0.115
+          },
+          "runs": 200,
+          "ship": 0.885,
+          "stop": 0.0,
+          "true_csat_diff": 0.0,
+          "true_rel": -0.08,
+          "true_reopen_diff": 0.0
+        },
+        "null": {
+          "correct_rate": 1.0,
+          "expected": "NOT_SHIP",
+          "iterate": 0.04,
+          "reasons": {
+            "FUTILE": 0.96,
+            "INCONCLUSIVE": 0.04
+          },
+          "runs": 200,
+          "ship": 0.0,
+          "stop": 0.96,
+          "true_csat_diff": 0.0,
+          "true_rel": 0.0,
+          "true_reopen_diff": 0.0
+        },
+        "small": {
+          "correct_rate": 0.935,
+          "expected": "NOT_SHIP",
+          "iterate": 0.655,
+          "reasons": {
+            "EFFECT_CONFIRMED": 0.065,
+            "FUTILE": 0.28,
+            "GUARDRAIL_NOT_RULED_OUT": 0.01,
+            "INCONCLUSIVE": 0.645
+          },
+          "runs": 200,
+          "ship": 0.065,
+          "stop": 0.28,
+          "true_csat_diff": 0.0,
+          "true_rel": -0.03,
+          "true_reopen_diff": 0.0
+        }
+      }
+    },
+    {
+      "guardrail_power": 0.9,
+      "n_per_arm": 7700,
+      "ship_upper_max": -0.02,
+      "worlds": {
+        "effective": {
+          "correct_rate": 0.905,
+          "expected": "SHIP",
+          "iterate": 0.095,
+          "reasons": {
+            "EFFECT_CONFIRMED": 0.905,
+            "GUARDRAIL_NOT_RULED_OUT": 0.095
+          },
+          "runs": 200,
+          "ship": 0.905,
+          "stop": 0.0,
+          "true_csat_diff": 0.0,
+          "true_rel": -0.1105,
+          "true_reopen_diff": 0.0
+        },
+        "harmful": {
+          "correct_rate": 1.0,
+          "expected": "NOT_SHIP",
+          "iterate": 0.04,
+          "reasons": {
+            "GUARDRAIL_HARM": 0.96,
+            "GUARDRAIL_NOT_RULED_OUT": 0.04
+          },
+          "runs": 200,
+          "ship": 0.0,
+          "stop": 0.96,
+          "true_csat_diff": 0.0194,
+          "true_rel": -0.1105,
+          "true_reopen_diff": 0.0324
+        },
+        "mde": {
+          "correct_rate": 0.885,
+          "expected": "SHIP",
+          "iterate": 0.115,
+          "reasons": {
+            "EFFECT_CONFIRMED": 0.885,
+            "GUARDRAIL_NOT_RULED_OUT": 0.115
+          },
+          "runs": 200,
+          "ship": 0.885,
+          "stop": 0.0,
+          "true_csat_diff": 0.0,
+          "true_rel": -0.08,
+          "true_reopen_diff": 0.0
+        },
+        "null": {
+          "correct_rate": 1.0,
+          "expected": "NOT_SHIP",
+          "iterate": 0.04,
+          "reasons": {
+            "FUTILE": 0.96,
+            "INCONCLUSIVE": 0.04
+          },
+          "runs": 200,
+          "ship": 0.0,
+          "stop": 0.96,
+          "true_csat_diff": 0.0,
+          "true_rel": 0.0,
+          "true_reopen_diff": 0.0
+        },
+        "small": {
+          "correct_rate": 0.935,
+          "expected": "NOT_SHIP",
+          "iterate": 0.655,
+          "reasons": {
+            "EFFECT_CONFIRMED": 0.065,
+            "FUTILE": 0.28,
+            "GUARDRAIL_NOT_RULED_OUT": 0.01,
+            "INCONCLUSIVE": 0.645
+          },
+          "runs": 200,
+          "ship": 0.065,
+          "stop": 0.28,
+          "true_csat_diff": 0.0,
+          "true_rel": -0.03,
+          "true_reopen_diff": 0.0
+        }
+      }
+    }
+  ],
+  "heldout": {
+    "n_per_arm": 7700,
+    "prereg_sha256": "be3cf9c8d3139764d66da1b380de88f6824760174dad1fdcb62a760430d5306e",
+    "runs_per_world": 200,
+    "seed_base": 900000,
+    "worlds": {
+      "effective": {
+        "correct_rate": 0.92,
+        "expected": "SHIP",
+        "iterate": 0.08,
+        "reasons": {
+          "EFFECT_CONFIRMED": 0.92,
+          "GUARDRAIL_NOT_RULED_OUT": 0.08
+        },
+        "runs": 200,
+        "ship": 0.92,
+        "stop": 0.0,
+        "true_csat_diff": 0.0,
+        "true_rel": -0.1105,
+        "true_reopen_diff": 0.0
+      },
+      "harmful": {
+        "correct_rate": 1.0,
+        "expected": "NOT_SHIP",
+        "iterate": 0.03,
+        "reasons": {
+          "GUARDRAIL_HARM": 0.97,
+          "GUARDRAIL_NOT_RULED_OUT": 0.03
+        },
+        "runs": 200,
+        "ship": 0.0,
+        "stop": 0.97,
+        "true_csat_diff": 0.0194,
+        "true_rel": -0.1105,
+        "true_reopen_diff": 0.0324
+      },
+      "mde": {
+        "correct_rate": 0.885,
+        "expected": "SHIP",
+        "iterate": 0.115,
+        "reasons": {
+          "EFFECT_CONFIRMED": 0.885,
+          "GUARDRAIL_NOT_RULED_OUT": 0.09,
+          "INCONCLUSIVE": 0.02,
+          "INVALID_SRM": 0.005
+        },
+        "runs": 200,
+        "ship": 0.885,
+        "stop": 0.0,
+        "true_csat_diff": 0.0,
+        "true_rel": -0.08,
+        "true_reopen_diff": 0.0
+      },
+      "null": {
+        "correct_rate": 1.0,
+        "expected": "NOT_SHIP",
+        "iterate": 0.035,
+        "reasons": {
+          "FUTILE": 0.965,
+          "INCONCLUSIVE": 0.035
+        },
+        "runs": 200,
+        "ship": 0.0,
+        "stop": 0.965,
+        "true_csat_diff": 0.0,
+        "true_rel": 0.0,
+        "true_reopen_diff": 0.0
+      },
+      "small": {
+        "correct_rate": 0.925,
+        "expected": "NOT_SHIP",
+        "iterate": 0.62,
+        "reasons": {
+          "EFFECT_CONFIRMED": 0.075,
+          "FUTILE": 0.305,
+          "INCONCLUSIVE": 0.62
+        },
+        "runs": 200,
+        "ship": 0.075,
+        "stop": 0.305,
+        "true_csat_diff": 0.0,
+        "true_rel": -0.03,
+        "true_reopen_diff": 0.0
+      }
+    }
+  },
+  "pitfalls": {
+    "clustering": {
+      "design_effect": 11.8994,
+      "effective": {
+        "cluster_reject": 0.28,
+        "naive_reject": 0.8175
+      },
+      "effective_n": 672.3054,
+      "icc": 0.0548,
+      "n": 8000,
+      "n_agents": 40,
+      "n_sims": 800,
+      "null": {
+        "cluster_reject": 0.04,
+        "naive_reject": 0.57
+      }
+    },
+    "cuped": {
+      "adj_mean": -0.9379,
+      "adj_sd": 0.2314,
+      "n": 4000,
+      "n_sims": 400,
+      "predicted_by_rho2": 0.318,
+      "raw_mean": -0.9375,
+      "raw_sd": 0.2854,
+      "rho": 0.5639,
+      "true_diff": -0.9233,
+      "variance_reduction": 0.3429
+    },
+    "multiple_comparisons": {
+      "fwer_bh": 0.0388,
+      "fwer_holm": 0.0325,
+      "fwer_naive": 0.4712,
+      "independent_formula": 0.5599,
+      "mean_false_discoveries_naive": 0.7588,
+      "n_sims": 800,
+      "n_tests": 16
+    },
+    "novelty": {
+      "last_week_overstatement": 0.9231,
+      "n_sims": 120,
+      "share_last_week_reaches_threshold": 0.1,
+      "share_week1_reaches_threshold": 0.5833,
+      "true_long_run_rel": -0.03,
+      "week1_overstatement": 1.7702,
+      "weekly_mean_rel": [
+        -0.0531,
+        -0.0333,
+        -0.0276,
+        -0.0277
+      ]
+    },
+    "peeking": {
+      "alternative": {
+        "fixed": 0.866,
+        "msprt": 0.578,
+        "msprt_mean_stop_fraction": 0.6311,
+        "peeking": 0.92
+      },
+      "n_looks": 10,
+      "n_sims": 1500,
+      "null": {
+        "fixed": 0.044,
+        "msprt": 0.0127,
+        "msprt_mean_stop_fraction": 0.6263,
+        "peeking": 0.1933
+      },
+      "tau_abs": 0.66,
+      "total_n": 6000
+    },
+    "post_treatment": {
+      "est_per_contact_rel": -0.2192,
+      "est_per_handled_rel": 0.0396,
+      "n": 200000,
+      "true_per_contact_rel": -0.2215,
+      "true_per_handled_rel": 0.039
+    },
+    "selection_bias": {
+      "mde": {
+        "naive_mean_rel": -0.3187,
+        "naive_significant_improvement": 1.0,
+        "randomised_mean_rel": -0.0802,
+        "skipped": 0,
+        "true_rel": -0.08
+      },
+      "n_sims": 300,
+      "null": {
+        "naive_mean_rel": -0.2596,
+        "naive_significant_improvement": 1.0,
+        "randomised_mean_rel": -0.0003,
+        "skipped": 0,
+        "true_rel": 0.0
+      }
+    },
+    "simpson": {
+      "n_sims": 200,
+      "pooled_mean": -0.047,
+      "pooled_sign_reversed": 1.0,
+      "randomised_mean": 0.0257,
+      "stratified_mean": 0.0258,
+      "true_by_segment": [
+        0.0347,
+        0.0108,
+        0.0249
+      ],
+      "true_diff": 0.0251,
+      "within_segment_mean": [
+        0.036,
+        0.0103,
+        0.0261
+      ]
+    },
+    "srm": {
+      "alpha": 0.001,
+      "bug_false_win_rate": 1.0,
+      "bug_mean_rel_estimate": -0.1532,
+      "false_alarm_rate": 0.001,
+      "lost_rule": "treated contacts with > 15 min lost with p=0.5",
+      "n_sims_bug": 300,
+      "srm_detects_bug": 0.6633,
+      "treated_share_mean": 0.4815,
+      "true_rel": 0.0
+    }
+  },
+  "prereg": {
+    "guardrails": {
+      "csat_low": {
+        "margin": 0.015
+      },
+      "reopen": {
+        "margin": 0.015
+      }
+    },
+    "n_per_arm": 7700,
+    "primary": {
+      "alpha": 0.05,
+      "cuped": true,
+      "mde_rel": -0.08,
+      "metric": "minutes",
+      "power": 0.8,
+      "practical_rel": -0.05,
+      "ship_upper_max": 0.0,
+      "unit": "relative change in agent minutes per contact (deflected contacts count as 0)"
+    },
+    "sha256": "be3cf9c8d3139764d66da1b380de88f6824760174dad1fdcb62a760430d5306e"
+  },
+  "validation": {
+    "alpha": 0.05,
+    "n_sims": 1500,
+    "pilot": {
+      "csat_low": 0.0592,
+      "deflect": 0.1057,
+      "mean": 8.6964,
+      "n": 40000,
+      "reopen": 0.081,
+      "rho": 0.575,
+      "sd": 9.1356
+    },
+    "plan": {
+      "binding": "guardrail",
+      "delta_minutes": 0.6957,
+      "guardrail_power": 0.9,
+      "n_guardrail_csat": 5198,
+      "n_guardrail_reopen": 6955,
+      "n_per_arm": 7700,
+      "n_primary_cuped": 1813,
+      "n_primary_raw": 2707,
+      "safety_factor": 1.1
+    },
+    "rows": [
+      {
+        "fpr": 0.048,
+        "fpr_halfwidth": 0.0108,
+        "metric": "minutes per contact (raw)",
+        "n_per_arm": 2707,
+        "power": 0.8187,
+        "power_halfwidth": 0.0195
+      },
+      {
+        "fpr": 0.052,
+        "fpr_halfwidth": 0.0112,
+        "metric": "minutes per contact (CUPED)",
+        "n_per_arm": 1813,
+        "power": 0.7913,
+        "power_halfwidth": 0.0206
+      },
+      {
+        "fpr": 0.04,
+        "fpr_halfwidth": 0.0099,
+        "metric": "deflection rate",
+        "n_per_arm": 2578,
+        "power": 0.81,
+        "power_halfwidth": 0.0199
+      }
+    ],
+    "target_power": 0.8
+  },
+  "worlds": {
+    "effective": {
+      "adoption": 0.5,
+      "csat_diff": 0.0,
+      "deflect_ctrl": 0.1045,
+      "deflect_diff": 0.0251,
+      "deflect_treat": 0.1296,
+      "edit_mean": 0.2857,
+      "minutes_ctrl": 8.352,
+      "minutes_diff": -0.9233,
+      "minutes_per_handled_ctrl": 9.3266,
+      "minutes_per_handled_treat": 8.5346,
+      "minutes_treat": 7.4287,
+      "rel_change": -0.1105,
+      "reopen_diff": 0.0
+    },
+    "harmful": {
+      "adoption": 0.5,
+      "csat_diff": 0.0194,
+      "deflect_ctrl": 0.1045,
+      "deflect_diff": 0.0251,
+      "deflect_treat": 0.1296,
+      "edit_mean": 0.2857,
+      "minutes_ctrl": 8.352,
+      "minutes_diff": -0.9233,
+      "minutes_per_handled_ctrl": 9.3266,
+      "minutes_per_handled_treat": 8.5346,
+      "minutes_treat": 7.4287,
+      "rel_change": -0.1105,
+      "reopen_diff": 0.0324
+    },
+    "mde": {
+      "adoption": 0.5,
+      "csat_diff": 0.0,
+      "deflect_ctrl": 0.1045,
+      "deflect_diff": 0.0251,
+      "deflect_treat": 0.1296,
+      "edit_mean": 0.2857,
+      "minutes_ctrl": 8.352,
+      "minutes_diff": -0.6682,
+      "minutes_per_handled_ctrl": 9.3266,
+      "minutes_per_handled_treat": 8.8277,
+      "minutes_treat": 7.6838,
+      "rel_change": -0.08,
+      "reopen_diff": 0.0
+    },
+    "null": {
+      "adoption": 0.5,
+      "csat_diff": 0.0,
+      "deflect_ctrl": 0.1045,
+      "deflect_diff": 0.0,
+      "deflect_treat": 0.1045,
+      "edit_mean": 0.2857,
+      "minutes_ctrl": 8.352,
+      "minutes_diff": 0.0,
+      "minutes_per_handled_ctrl": 9.3266,
+      "minutes_per_handled_treat": 9.3266,
+      "minutes_treat": 8.352,
+      "rel_change": 0.0,
+      "reopen_diff": 0.0
+    },
+    "small": {
+      "adoption": 0.5,
+      "csat_diff": 0.0,
+      "deflect_ctrl": 0.1045,
+      "deflect_diff": 0.0095,
+      "deflect_treat": 0.114,
+      "edit_mean": 0.2857,
+      "minutes_ctrl": 8.352,
+      "minutes_diff": -0.2506,
+      "minutes_per_handled_ctrl": 9.3266,
+      "minutes_per_handled_treat": 9.1437,
+      "minutes_treat": 8.1014,
+      "rel_change": -0.03,
+      "reopen_diff": 0.0
+    }
+  }
+}

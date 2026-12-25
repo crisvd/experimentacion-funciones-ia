@@ -1,0 +1,53 @@
+{
+  "derived_from_dev_pilot": {
+    "dev_seed": 1000,
+    "pilot": {
+      "csat_low": 0.05915,
+      "deflect": 0.1057,
+      "mean": 8.696371532505854,
+      "n": 40000,
+      "reopen": 0.081025,
+      "rho": 0.5749535685907308,
+      "sd": 9.135591252176466
+    },
+    "plan": {
+      "binding": "guardrail",
+      "delta_minutes": 0.6957097226004683,
+      "guardrail_power": 0.9,
+      "n_guardrail_csat": 5198,
+      "n_guardrail_reopen": 6955,
+      "n_per_arm": 7700,
+      "n_primary_cuped": 1813,
+      "n_primary_raw": 2707,
+      "safety_factor": 1.1
+    }
+  },
+  "description": "Frozen analysis plan for the suggested-reply / instant-answer experiment. Edit only before launch, and update config/prereg.lock in the same commit.",
+  "guardrails": {
+    "csat_low": {
+      "margin": 0.015
+    },
+    "reopen": {
+      "margin": 0.015
+    }
+  },
+  "heldout": {
+    "runs_per_world": 200,
+    "seed_base": 900000
+  },
+  "n_per_arm": 7700,
+  "p_treat": 0.5,
+  "primary": {
+    "alpha": 0.05,
+    "cuped": true,
+    "mde_rel": -0.08,
+    "metric": "minutes",
+    "power": 0.8,
+    "practical_rel": -0.05,
+    "ship_upper_max": 0.0,
+    "unit": "relative change in agent minutes per contact (deflected contacts count as 0)"
+  },
+  "run_days": 14,
+  "srm_alpha": 0.001,
+  "version": 1
+}

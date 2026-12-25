@@ -1,0 +1,30 @@
+name: ci
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install
+        run: pip install -r requirements.txt
+      - name: The frozen plan matches its lock
+        run: python -m abtest check-prereg
+      - name: Tests
+        run: python -W ignore -m unittest discover -s tests -t . -v
+      - name: The committed report reproduces
+        run: python -m abtest report --check
+      - name: The notebook executes headless and its outputs reproduce
+        run: python scripts/run_notebook.py --check
+      - name: Command line smoke test
+        run: |
+          python -m abtest power --sd 1 --delta 0.5 | grep "n per arm = 63"
+          python -m abtest decide --world harmful | grep GUARDRAIL_HARM
+          rc=0; python -m abtest freeze || rc=$?; test "$rc" -eq 2
