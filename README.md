@@ -32,7 +32,7 @@ simulator (known truth) ─► plan: pilot -> sample size -> validated against s
 | minutes per contact, CUPED | 1,813 | 5.2% | 79.1% |
 | deflection rate | 2,578 | 4.0% | 81.0% |
 
-(simulation error about +-1 to 2 points). The **planned** sample is larger, 7,700 per arm, because the reopen-rate guardrail needs 7,012 at 90% power: ruling out harm costs more users than finding a benefit.
+(simulation error about +-1 to 2 points). The **planned** sample is larger, 7,700 per arm, because the reopen-rate guardrail needs 6,955 at 90% power: ruling out harm costs more users than finding a benefit.
 
 **The mistakes, with their damage** (true effects known; each has a fix, implemented and measured):
 

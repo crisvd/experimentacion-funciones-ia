@@ -28,7 +28,7 @@ Each entry says what was chosen, why, what it costs, and what would change my mi
 
 ## 7. Size the experiment for the most demanding requirement, not just the headline metric
 
-**Chosen:** `n = max(primary with CUPED, each guardrail) x 1.10`, rounded to 100. **Why:** a decision needs the primary metric *and* the guardrails to be conclusive. Here the primary metric needs 1,813 users per arm, the reopen-rate guardrail 7,012: the guardrail, not the headline, sets the size (7,700 per arm). The 1.10 covers that the pilot's variance is itself an estimate. **Cost:** four times the sample the headline alone would suggest. **What the dev calibration showed:** sized for 80% guardrail power, the rule shipped a truly good feature (-11%) only 74% of the time, because 25% of runs could not rule out harm. At 90% it ships 90%. That is why guardrail power is a separate, higher setting than the primary's 80%.
+**Chosen:** `n = max(primary with CUPED, each guardrail) x 1.10`, rounded to 100. **Why:** a decision needs the primary metric *and* the guardrails to be conclusive. Here the primary metric needs 1,813 users per arm, the reopen-rate guardrail 6,955: the guardrail, not the headline, sets the size (7,700 per arm). The 1.10 covers that the pilot's variance is itself an estimate. **Cost:** four times the sample the headline alone would suggest. **What the dev calibration showed:** sized for 80% guardrail power, the rule shipped a truly good feature (-11%) only 74% of the time, because 25% of runs could not rule out harm. At 90% it ships 90%. That is why guardrail power is a separate, higher setting than the primary's 80%.
 
 ## 8. Guardrails are non-inferiority checks with a stated margin
 

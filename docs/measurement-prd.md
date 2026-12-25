@@ -61,7 +61,7 @@ Agents spend most of their day on repetitive contacts. **Hypothesis:** offering 
 | Alpha / power | 5% two-sided / 80% | convention |
 | Guardrail base rates | reopen 8.1%, low-CSAT 5.9% | pilot |
 | Guardrail margin / power | +1.5 pp / 90% | business judgement |
-| **Needed per arm** | primary 1,813 (CUPED); reopen 7,012; low-CSAT 5,281 | formulas, validated by simulation |
+| **Needed per arm** | primary 1,813 (CUPED); reopen 6,955; low-CSAT 5,281 | formulas, validated by simulation |
 | **Planned per arm** | **7,700** (largest x 1.10, rounded) | the guardrails set the size |
 
 ## 6. Analysis plan

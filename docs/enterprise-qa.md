@@ -6,7 +6,7 @@
 
 **What if it is significant but tiny?** The rule has a *practical* threshold (-5%) separate from significance. A statistically significant -2% is not shipped. And the other way: an effect that is positive but whose interval still reaches the threshold is ITERATE, not STOP.
 
-**Why is the sample so large for such a modest effect?** Two reasons. The metric is noisy (coefficient of variation about 1.05), and the guardrails need more users than the headline: 1,813 per arm are enough for the primary metric with CUPED, 7,012 for the reopen guardrail at 90% power. Ruling out harm is harder than finding a benefit.
+**Why is the sample so large for such a modest effect?** Two reasons. The metric is noisy (coefficient of variation about 1.05), and the guardrails need more users than the headline: 1,813 per arm are enough for the primary metric with CUPED, 6,955 for the reopen guardrail at 90% power. Ruling out harm is harder than finding a benefit.
 
 **What are guardrails and who owns them?** Metrics that must not get worse (reopens, low satisfaction). Each has a written margin. In the "harmful" world the feature cut minutes by 11% and raised reopens by 3.2 points; the rule stopped it in 97% of runs. Someone has to own the margin: it is a business decision about what a reopen costs, and the one in this repository is invented.
 
