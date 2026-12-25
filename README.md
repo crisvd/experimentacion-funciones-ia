@@ -78,6 +78,7 @@ It shipped a harmful or null feature in none of 400 runs, and a trivial -3% effe
 * The SRM check caught the simulated bug in 66% of runs; it is necessary, not sufficient.
 * Not built: Bayesian analysis, switchback or geo experiments, interference, heterogeneous effects, CUPAC, an A/A test on real traffic, long-run holdouts, clustered ratio-metric standard errors.
 * The decision rule ships a true -3% effect 7.5% of the time; making it stricter costs sample size.
+* **Bit-exact reproduction depends on library versions.** `requirements.txt` does not pin numpy/scipy. On Python 3.12 (numpy 2.5.5, scipy 1.18.1) `report --check` and the notebook reproduce; on Python 3.11 pip resolves numpy 2.4.6 / scipy 1.17.1 and one Monte Carlo cell differed by 2.0 points (SRM detection 68.3% vs 66.3%, 600 runs, whose standard error is ~1.9 points). All 101 tests pass on 3.11 and 3.12; only the byte-level report and notebook checks are restricted to 3.12 in CI. Found by adding 3.11 to the CI matrix.
 
 ## Run it
 

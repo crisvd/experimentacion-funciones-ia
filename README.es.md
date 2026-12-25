@@ -25,6 +25,7 @@ La potencia de la regla estaba limitada por las métricas de resguardo (74 % pub
 ## Qué NO hace
 
 Nada aquí es un efecto real: el 11 % lo puse yo en el simulador. El simulador y el análisis comparten supuestos. La correlación de CUPED, el margen de las métricas de resguardo y el umbral práctico (-5 %) son inventados. El candado del plan es un hash, no un control de acceso. No incluye análisis bayesiano, experimentos con interferencia, efectos heterogéneos, ni una prueba A/A sobre tráfico real.
+* **La reproducción exacta depende de las versiones de las bibliotecas.** `requirements.txt` no fija numpy/scipy. En Python 3.12 (numpy 2.5.5, scipy 1.18.1) el informe y el cuaderno se reproducen; en 3.11 pip instala numpy 2.4.6 / scipy 1.17.1 y una celda Monte Carlo difirió 2,0 puntos (detección SRM 68,3 % contra 66,3 %, con error estándar ~1,9 puntos). Las 101 pruebas pasan en 3.11 y 3.12; el CI solo exige la reproducción exacta en 3.12. Lo encontró agregar 3.11 a la matriz de CI.
 
 ## Cómo correrlo
 

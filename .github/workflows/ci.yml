@@ -22,9 +22,11 @@ jobs:
         run: python -m abtest check-prereg
       - name: Tests
         run: python -W ignore -m unittest discover -s tests -t . -v
-      - name: The committed report reproduces
+      - name: The committed report reproduces (pinned to the version it was generated on)
+        if: matrix.python == '3.12'
         run: python -m abtest report --check
       - name: The notebook executes headless and its outputs reproduce
+        if: matrix.python == '3.12'
         run: python scripts/run_notebook.py --check
       - name: Command line smoke test
         run: |
